@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/portal.css">
+    <title>Log in | CareerConnect</title>
+</head>
+
+<body class="form-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">C</span> CareerConnect</a>
+        <nav id="mainNav"></nav>
+    </header>
+    <main class="form-wrap">
+        <div class="form-intro"><span class="eyebrow">WELCOME BACK</span>
+            <h1>Log in to your account.</h1>
+            <p>Apply for jobs, track applications and manage your profile.</p>
+        </div>
+        <form id="loginForm" class="panel"><label>Email address<input type="email" name="email" required
+                    autocomplete="email" placeholder="you@example.com"></label>
+            <label>Password<input type="password" name="password" required autocomplete="current-password"
+                    placeholder="Your password"></label>
+            <button class="button primary full" type="submit">Log in →</button>
+            <p id="msg" class="form-message"></p>
+        </form>
+        <p class="auth-note">New here? <a href="register.html">Create an account</a></p>
+    </main>
+    <script src="assets/core.js"></script>
+    <script src="assets/auth.js"></script>
+</body>
+
+</html>

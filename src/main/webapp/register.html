@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/portal.css"><title>Create Account | CareerConnect</title></head><body class="form-page"><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">C</span> CareerConnect</a><nav id="mainNav"></nav></header>
+<main class="form-wrap"><div class="form-intro"><span class="eyebrow">GET STARTED</span><h1>Create your account.</h1><p>Join CareerConnect and start exploring new opportunities.</p></div>
+<form id="registerForm" class="panel"><label>Full name<input name="name" required maxlength="100" placeholder="Enter your full name"></label>
+<label>Email address<input type="email" name="email" required maxlength="150" placeholder="you@example.com"></label>
+<label>Password<input type="password" name="password" required minlength="8" maxlength="100" autocomplete="new-password" placeholder="At least 8 characters"></label>
+<label>Phone<input name="phone" maxlength="15" placeholder="Phone number"></label>
+<label>I am a<select name="role_id" id="roleSel" required><option value="3">Job Seeker</option><option value="2">Employer</option></select></label>
+<div id="employerFields" class="hidden"><label>Company name<input name="company_name" id="companyName" maxlength="150" placeholder="Your company"></label><label>Your designation<input name="designation" maxlength="100" placeholder="e.g. HR Manager"></label></div>
+<button class="button primary full" type="submit">Create account →</button><p id="msg" class="form-message"></p></form>
+<p class="auth-note">Already registered? <a href="login.html">Log in</a></p></main>
+<script src="assets/core.js"></script><script src="assets/auth.js"></script></body></html>

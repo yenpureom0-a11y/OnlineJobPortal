@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/portal.css">
+    <title>Apply for a Job | CareerConnect</title>
+</head>
+
+<body class="form-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">C</span> CareerConnect</a>
+        <nav id="mainNav"></nav>
+    </header>
+    <main class="form-wrap">
+        <div class="form-intro"><span class="eyebrow">TAKE THE NEXT STEP</span>
+            <h1>Submit your application.</h1>
+            <p>Choose a resume and tell the employer why you are a great fit.</p>
+        </div>
+        <form id="applyForm" class="panel">
+            <div class="job-summary" id="jobSummary">Loading job...</div>
+            <label>Resume<select name="resume_id" id="resumeSel"></select></label>
+            <div id="uploadBox" class="hidden"><label>Resume title<input id="newTitle" maxlength="100"
+                        placeholder="e.g. Software Developer CV"></label><label>Resume file (PDF, DOC, DOCX – max 5
+                    MB)<input type="file" id="newFile" accept=".pdf,.doc,.docx"></label></div>
+            <label>Cover letter<textarea name="cover_letter" rows="5" maxlength="5000"
+                    placeholder="Tell the employer why you are interested"></textarea></label>
+            <button class="button primary full" type="submit" id="submitBtn">Submit application →</button>
+            <p id="msg" class="form-message"></p>
+        </form>
+    </main>
+    <script src="assets/core.js"></script>
+    <script src="assets/apply.js"></script>
+</body>
+
+</html>

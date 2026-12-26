@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerConnect | Find Your Next Opportunity</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/portal.css">
+</head>
+
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">C</span> CareerConnect</a>
+    <nav id="mainNav"></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>Find a job that<br><em>moves you forward.</em></h1>
+        <p>Explore opportunities, discover great companies and take the next step in your career.</p><a
+          class="button primary" href="#jobs">Explore jobs <span>→</span></a>
+        <div class="hero-note"><span class="dot"></span> New opportunities are added regularly</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-card card-one"><span class="mini-icon">✦</span><b>Find your fit</b><small>Opportunities for
+            every ambition</small></div>
+        <div class="art-card card-two">
+          <div class="avatar-row"><i>JD</i><i>MK</i><i>AS</i><strong>+2k</strong></div><b>People moving
+            forward</b><small>Build your future with confidence</small>
+        </div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="art-center">CC</div>
+      </div>
+    </section>
+    <section class="stats">
+      <div><b>Discover</b><span>Roles across industries</span></div>
+      <div><b>Connect</b><span>With growing companies</span></div>
+      <div><b>Grow</b><span>Build your career journey</span></div>
+    </section>
+    <section class="jobs-section" id="jobs">
+      <div class="section-heading">
+        <div><span class="eyebrow">OPPORTUNITIES</span>
+          <h2>Latest job openings</h2>
+          <p>Find a role that matches your skills and goals.</p>
+        </div><button class="button outline" id="refreshJobs">Refresh jobs ↻</button>
+      </div>
+      <div class="filters"><input id="q" type="search" placeholder="Job title, keyword or company"
+          maxlength="100"><input id="loc" type="search" placeholder="Location" maxlength="100"><select id="type">
+          <option value="">All job types</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Internship</option>
+          <option>Contract</option>
+        </select><select id="cat">
+          <option value="">All categories</option>
+        </select></div>
+      <div class="filters2"><input id="maxExp" type="number" min="0" max="60"
+          placeholder="Your experience (years)"><input id="minSal" type="number" min="0" step="10000"
+          placeholder="Minimum salary (₹)"><select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="salary">Highest salary</option>
+        </select><button class="button outline" id="clearFilters" type="button">Clear</button></div>
+      <div id="jobList" class="job-grid">
+        <div class="loading">Loading opportunities...</div>
+      </div>
+      <div class="pager" id="pager"></div>
+      <p class="api-hint" id="apiHint"></p>
+      <dialog class="modal" id="jobModal">
+        <div class="modal-body" id="jobModalBody"></div>
+      </dialog>
+    </section>
+    <section class="how" id="how"><span class="eyebrow">SIMPLE STEPS</span>
+      <h2>Your next role is closer than you think.</h2>
+      <div class="steps">
+        <article><span>01</span>
+          <h3>Explore</h3>
+          <p>Browse available roles and discover opportunities that interest you.</p>
+        </article>
+        <article><span>02</span>
+          <h3>Prepare</h3>
+          <p>Create your account and keep your professional details ready.</p>
+        </article>
+        <article><span>03</span>
+          <h3>Apply</h3>
+          <p>Submit your application and take the next step in your career.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">C</span> CareerConnect</a><span>© 2026
+      CareerConnect · Your career, your next move.</span></footer>
+  <script src="assets/core.js"></script>
+  <script src="assets/jobs.js"></script>
+</body>
+
+</html>
